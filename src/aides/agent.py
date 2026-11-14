@@ -95,6 +95,8 @@ class Agent:
                     content = json.dumps({"erreur": "Arguments JSON invalides."}, ensure_ascii=False)
                     messages.append({"role": "tool", "tool_call_id": call["id"], "content": content})
                     continue
+                if name == "envoyer_demande" and isinstance(args.get("destinataire"), str):
+                    args["destinataire"] = args["destinataire"].strip().lower()
                 if name in T.SCHEMAS and T.effect_of(name) == T.IRREVERSIBLE:
                     gate_error = self._check_gate(args, state)
                     if gate_error:         # inutile de deranger l'utilisateur si le code refuse deja

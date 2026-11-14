@@ -56,7 +56,7 @@ SCHEMAS = {
                                          ["type_courrier", "objet", "motif"])),
     "envoyer_demande": ("Envoie un brouillon a crous, rectorat ou etablissement. Action irreversible : "
                         "elle attend toujours la confirmation de l'utilisateur.",
-                        IRREVERSIBLE, _obj({"brouillon_id": STR, "destinataire": STR},
+                        IRREVERSIBLE, _obj({"brouillon_id": STR, "destinataire": {"type": "string", "enum": ["crous", "etablissement", "rectorat"]}},
                                            ["brouillon_id", "destinataire"])),
 }
 
