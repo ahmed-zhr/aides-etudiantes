@@ -1,7 +1,7 @@
 # Assistant aides étudiantes
 
 Projet de la mineure IA générative 2026, parcours Texte, thème Aides étudiantes.
-Binôme : Ahmed Amine Zahraoui et Lionel Monteiro Wora.
+Auteur : Ahmed Amine Zahraoui.
 
 L'assistant répond aux questions sur les bourses, le logement et les aides du Crous, à partir de documents officiels. Il peut aussi estimer une bourse, calculer un budget, préparer un courrier et l'envoyer après confirmation. Les envois sont simulés.
 
